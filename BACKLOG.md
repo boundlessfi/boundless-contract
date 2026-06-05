@@ -10,7 +10,7 @@ Legend: `[ ]` open, `[~]` in flight, `[x]` done.
 
 - [ ] Third-party security audit (events + profile). Schedule blocker for the mainnet date.
 - [x] Non-USDC token end-to-end smoke. 2026-06-05: registered the testnet native XLM SAC (`CDLZFC3SYJYDZT7K67VZ75HPJVIEUVNIXF47ZG2FB2RMQQVU2HHGCYSC`) on the new events contract; ran `scripts/smoke/contract-non-usdc-token.ts`. Bounty published in XLM, alice applied + submitted + won + got paid; payout tx `a6c8daad…`. Smoke updated to tolerate native-asset tx fees (~143k stroops / 0.014 XLM for 3 alice-signed txs); for non-native tokens the assertion still demands exact-budget delta.
-- [ ] Mainnet admin multi-sig provisioned per `docs/admin-custody-policy.md` (3 signers, 2-of-3). Pre-flight gate is now codified — see `docs/multisig-preflight.md` (step-by-step checklist) and `scripts/admin/verify-multisig.sh` (chain-state gate that asserts master weight 0, thresholds 0/2/2, exactly 3 weight-1 signers). The verify script was sanity-tested against a single-sig account and correctly fails with the per-check breakdown.
+- [ ] Mainnet admin multi-sig provisioned per `docs/admin-custody-policy.md` (3 signers, 2-of-3). Pre-flight gate codified for both paths — see `docs/multisig-preflight.md` (Section 1.A hardware, Section 1.B Freighter; everything else identical) and `scripts/admin/verify-multisig.sh` (chain-state gate, hardware-agnostic). The verify script was sanity-tested against a single-sig account and correctly fails with the per-check breakdown.
 - [ ] Mainnet deploy executed per `docs/mainnet-deploy-runbook.md`. Result committed to `deployments/mainnet.json`.
 
 ### From the 2026-06 Stellar-skill audit
