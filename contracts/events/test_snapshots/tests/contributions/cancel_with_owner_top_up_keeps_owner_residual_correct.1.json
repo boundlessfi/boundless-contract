@@ -151,6 +151,12 @@
                     },
                     {
                       "key": {
+                        "symbol": "manager"
+                      },
+                      "val": "void"
+                    },
+                    {
+                      "key": {
                         "symbol": "owner"
                       },
                       "val": {
@@ -225,7 +231,7 @@
                   ]
                 },
                 {
-                  "bytes": "9e480a0822b911c515ff8125d43e11df621f3a2b677e2067e31da0c4800b10d0"
+                  "bytes": "25f9e10f71de39720a98b99060942453c30e270f620c8e2e628c37f3aca6ba72"
                 }
               ]
             }
@@ -296,7 +302,7 @@
                   "i128": "2000000000"
                 },
                 {
-                  "bytes": "ab6b3c87767bd5f3d2e02ce9ea38dde238763cc1b175c8a29f8dc9062fb8c431"
+                  "bytes": "40a6f1c61640c87b82ca9fc1e4513263896ddfce6654ad2ff98dc4232bc46f7b"
                 }
               ]
             }
@@ -367,7 +373,7 @@
                   "i128": "3000000000"
                 },
                 {
-                  "bytes": "63c76c48f5c94de1dd93708c77e9b6247384ac4a3cbd32ee8dbc5634ce18ad15"
+                  "bytes": "54ac0f0d165cb2d2a094236d5be197933d9293722471471e5fc3643194c48ee3"
                 }
               ]
             }
@@ -412,7 +418,7 @@
                   "u64": "1"
                 },
                 {
-                  "bytes": "46e0edd66dc4eaf0d25038b33e8821574dee4f107056cc04a7dbd35e8778870f"
+                  "bytes": "08a10c04c0016b86de610e61d553a14e43230b470feb1ec70797d4a9435a1fee"
                 }
               ]
             }
@@ -438,7 +444,7 @@
                   "u32": 25
                 },
                 {
-                  "bytes": "c5e8890d124440914f5105bb4ae8208d924119e8f87619b80d1fb7eeed0b4a2f"
+                  "bytes": "3f3eb63fca95858f33dd3c7ae090325960ccbcae7ffe337e57adbd9c2a996b2c"
                 }
               ]
             }
@@ -460,7 +466,7 @@
                   "u64": "1"
                 },
                 {
-                  "bytes": "1b3a7b85c1af8997a9854b2d3070c1eefb512d9c9af04a8be9ce4d358d39524d"
+                  "bytes": "238e9722e1f6b581f3df99fd3024614317b1af8b1fef801b7f03b67b1b156386"
                 }
               ]
             }
@@ -1108,7 +1114,7 @@
                   "symbol": "OpSeen"
                 },
                 {
-                  "bytes": "1b3a7b85c1af8997a9854b2d3070c1eefb512d9c9af04a8be9ce4d358d39524d"
+                  "bytes": "08a10c04c0016b86de610e61d553a14e43230b470feb1ec70797d4a9435a1fee"
                 }
               ]
             },
@@ -1128,7 +1134,7 @@
                       "symbol": "OpSeen"
                     },
                     {
-                      "bytes": "1b3a7b85c1af8997a9854b2d3070c1eefb512d9c9af04a8be9ce4d358d39524d"
+                      "bytes": "08a10c04c0016b86de610e61d553a14e43230b470feb1ec70797d4a9435a1fee"
                     }
                   ]
                 },
@@ -1153,7 +1159,7 @@
                   "symbol": "OpSeen"
                 },
                 {
-                  "bytes": "46e0edd66dc4eaf0d25038b33e8821574dee4f107056cc04a7dbd35e8778870f"
+                  "bytes": "238e9722e1f6b581f3df99fd3024614317b1af8b1fef801b7f03b67b1b156386"
                 }
               ]
             },
@@ -1173,7 +1179,7 @@
                       "symbol": "OpSeen"
                     },
                     {
-                      "bytes": "46e0edd66dc4eaf0d25038b33e8821574dee4f107056cc04a7dbd35e8778870f"
+                      "bytes": "238e9722e1f6b581f3df99fd3024614317b1af8b1fef801b7f03b67b1b156386"
                     }
                   ]
                 },
@@ -1198,7 +1204,7 @@
                   "symbol": "OpSeen"
                 },
                 {
-                  "bytes": "63c76c48f5c94de1dd93708c77e9b6247384ac4a3cbd32ee8dbc5634ce18ad15"
+                  "bytes": "25f9e10f71de39720a98b99060942453c30e270f620c8e2e628c37f3aca6ba72"
                 }
               ]
             },
@@ -1218,7 +1224,7 @@
                       "symbol": "OpSeen"
                     },
                     {
-                      "bytes": "63c76c48f5c94de1dd93708c77e9b6247384ac4a3cbd32ee8dbc5634ce18ad15"
+                      "bytes": "25f9e10f71de39720a98b99060942453c30e270f620c8e2e628c37f3aca6ba72"
                     }
                   ]
                 },
@@ -1243,7 +1249,7 @@
                   "symbol": "OpSeen"
                 },
                 {
-                  "bytes": "9e480a0822b911c515ff8125d43e11df621f3a2b677e2067e31da0c4800b10d0"
+                  "bytes": "3f3eb63fca95858f33dd3c7ae090325960ccbcae7ffe337e57adbd9c2a996b2c"
                 }
               ]
             },
@@ -1263,7 +1269,7 @@
                       "symbol": "OpSeen"
                     },
                     {
-                      "bytes": "9e480a0822b911c515ff8125d43e11df621f3a2b677e2067e31da0c4800b10d0"
+                      "bytes": "3f3eb63fca95858f33dd3c7ae090325960ccbcae7ffe337e57adbd9c2a996b2c"
                     }
                   ]
                 },
@@ -1288,7 +1294,7 @@
                   "symbol": "OpSeen"
                 },
                 {
-                  "bytes": "ab6b3c87767bd5f3d2e02ce9ea38dde238763cc1b175c8a29f8dc9062fb8c431"
+                  "bytes": "40a6f1c61640c87b82ca9fc1e4513263896ddfce6654ad2ff98dc4232bc46f7b"
                 }
               ]
             },
@@ -1308,7 +1314,7 @@
                       "symbol": "OpSeen"
                     },
                     {
-                      "bytes": "ab6b3c87767bd5f3d2e02ce9ea38dde238763cc1b175c8a29f8dc9062fb8c431"
+                      "bytes": "40a6f1c61640c87b82ca9fc1e4513263896ddfce6654ad2ff98dc4232bc46f7b"
                     }
                   ]
                 },
@@ -1333,7 +1339,7 @@
                   "symbol": "OpSeen"
                 },
                 {
-                  "bytes": "c5e8890d124440914f5105bb4ae8208d924119e8f87619b80d1fb7eeed0b4a2f"
+                  "bytes": "54ac0f0d165cb2d2a094236d5be197933d9293722471471e5fc3643194c48ee3"
                 }
               ]
             },
@@ -1353,7 +1359,7 @@
                       "symbol": "OpSeen"
                     },
                     {
-                      "bytes": "c5e8890d124440914f5105bb4ae8208d924119e8f87619b80d1fb7eeed0b4a2f"
+                      "bytes": "54ac0f0d165cb2d2a094236d5be197933d9293722471471e5fc3643194c48ee3"
                     }
                   ]
                 },
