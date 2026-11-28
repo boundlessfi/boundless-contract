@@ -276,7 +276,7 @@ For audit panel reference -- these Scout warnings require no code change:
 ## Re-scan, September 2026 (events 1.7.0, profile 1.2.0)
 
 **Date:** 2026-09-11
-**Source:** `feat/escrow-open-pool` @ `0943d26`
+**Source:** the events 1.7.0 and profile 1.2.0 code, the builds pinned in `docs/history/mainnet-upgrade-runbook-2026-08.md`
 **Tool:** `cargo-scout-audit` 0.3.16, detectors toolchain `nightly-2025-08-07`
 **Command:** `cargo scout-audit --output-format md -- --target=wasm32v1-none --no-default-features`, run per crate
 
@@ -323,7 +323,7 @@ Net, as first triaged: one real low-severity finding (S-1); zero real CRITICAL o
 ## Re-scan, October 2026 (events 2.0.0, profile 1.2.1)
 
 **Date:** 2026-10-03
-**Source:** `feat/grant-hardening` working tree over `7abbf5c` (grant hardening, release validator, soroban-sdk 28.0.0)
+**Source:** the events 2.0.0 and profile 1.2.1 code under review in #166 (grant hardening, release validator, soroban-sdk 28.0.0), merged as `7fd2d3c`
 **Tool:** `cargo-scout-audit` 0.3.17, detectors toolchain `nightly-2025-09-18`
 **Command:** `cargo scout-audit --output-format md -- --target=wasm32v1-none --no-default-features`, run per crate
 

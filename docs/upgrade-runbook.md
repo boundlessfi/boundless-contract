@@ -264,9 +264,8 @@ so finish or cancel it first.
 ## 8. Mainnet 1.7.0 to 1.8.0
 
 Mainnet takes the 2.0.0 code under a 1.x label. Tag `events-v1.8.0` (commit
-`7a7295f` on branch `release/events-1.8.0`) is the 2.0.0 commit `8b4f054` with
-only the events version changed, so this branch keeps building 2.1.0 for
-testnet. The backend turns on
+`9ad2c95`) is the 2.0.0 commit `7fd2d3c` with only the events version changed,
+so this branch keeps building 2.1.0 for testnet. The backend turns on
 grants and held-refund claims for events 2.0.0 or later, so both stay off on
 mainnet until a 2.x upgrade. A refund 1.8.0 holds back during a cancellation
 stays claimable on chain and can be paid once that upgrade lands.
