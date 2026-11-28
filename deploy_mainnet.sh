@@ -489,7 +489,7 @@ cmd_register_token() {
     admin="$(ADMIN_SOURCE="$deployer" contract_read "$events_id" get_admin | read_json_string)" || \
         err "could not read the events admin"
     [ "$admin" = "$deployer" ] || \
-        err "admin is now $admin; register tokens through the multisig (docs/contract-ops-runbook.md)"
+        err "admin is now $admin; register tokens through the multisig"
 
     wrapped="$(stellar contract id asset --asset "$asset" --network "$NETWORK")"
     [ "$wrapped" = "$token" ] || err "$asset is wrapped by $wrapped, not $token"

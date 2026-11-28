@@ -3,9 +3,7 @@
 This covers a fresh deployment of `boundless-profile` and `boundless-events`:
 build, deploy, wire the two together, register tokens, verify, and on mainnet
 hand admin to the multisig. Upgrading a live deployment is in
-`docs/upgrade-runbook.md`; how a multisig transaction is built, signed and
-submitted is in `docs/contract-ops-runbook.md`; who may sign what is in
-`docs/admin-custody-policy.md`.
+`docs/upgrade-runbook.md`.
 
 Testnet and futurenet deploy with `scripts/deploy/*.sh`. Mainnet deploys with
 `./deploy_mainnet.sh`, which adds a typed confirmation, checks the CLI network
@@ -122,8 +120,7 @@ contract should be paused.
 - The release has been through the third-party audit, and the same commit has
   been deployed and exercised on testnet.
 - The admin multisig is provisioned and passes
-  `scripts/admin/verify-multisig.sh` with the signer roster pinned
-  (`docs/multisig-guide.md`, Part E).
+  `scripts/admin/verify-multisig.sh` with the signer roster pinned.
 - The fee account exists, is funded, and holds an authorized trustline for
   every token you will register.
 - Two people who can stop the deploy are present for the whole window.
@@ -133,7 +130,7 @@ contract should be paused.
 Configure a named network once and use only that name. `deploy_mainnet.sh`
 checks that it carries the public passphrase and a real RPC URL, and refuses
 to run while `STELLAR_RPC_URL` or `STELLAR_NETWORK_PASSPHRASE` is set (mixing
-the two breaks RPC resolution; see `docs/contract-ops-runbook.md`, rule 5).
+the two breaks RPC resolution).
 
 ```sh
 stellar network add boundless-mainnet \
@@ -178,8 +175,8 @@ the contract wraps and the fee account trustline must pass before anything is
 signed. For native XLM pass `native` and the id from
 `stellar contract id asset --asset native --network "$STELLAR_NETWORK"`.
 `register-token` only works while the deployer is still admin; after the
-rotation, register through the multisig (`docs/contract-ops-runbook.md`,
-Section 5) and run `verify-fee-trustline.sh` first.
+rotation, register through the multisig and run `verify-fee-trustline.sh`
+first.
 
 ### 4.5 Verify, smoke, rotate admin
 
@@ -213,8 +210,8 @@ stellar contract invoke --network "$STELLAR_NETWORK" \
       --source-account <MULTISIG_G_ADDRESS> > events-accept-admin.xdr
 ```
 
-Sign it sequentially with two signers and submit it with `stellar tx send`
-(`docs/contract-ops-runbook.md`, Section 5). Repeat for the profile contract.
+Sign it sequentially with two signers and submit it with `stellar tx send`.
+Repeat for the profile contract.
 Then confirm both admins changed and record the four transaction hashes:
 
 ```sh

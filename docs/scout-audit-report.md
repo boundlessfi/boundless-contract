@@ -145,7 +145,7 @@ let percent = record
 
 **Assessment: Confirmed for the original `start_cancel`; remediated in events 1.2.0.** The contributor cap of 5,000 did not make the old snapshot loop safe because every iteration read both the contributor address and amount. The transaction could exceed Soroban resource limits well before reaching the cap.
 
-The 1.2.0 fix maintains `NonOwnerContributionTotal` in `add_funds`, so `start_cancel` snapshots cancellation math with one aggregate read. Mainnet was verified to contain no event rows before this storage change. Older zero-contributor rows initialize the key lazily, while a missing total with existing contributors fails closed. Each crank processes at most 25 contributor slots. `process_cancel_batch` and `finalize_cancel` are permissionless after cancellation starts, removing manager availability as a second refund-liveness dependency. Documented in `docs/threat-model.md` under DoS.2.
+The 1.2.0 fix maintains `NonOwnerContributionTotal` in `add_funds`, so `start_cancel` snapshots cancellation math with one aggregate read. Mainnet was verified to contain no event rows before this storage change. Older zero-contributor rows initialize the key lazily, while a missing total with existing contributors fails closed. Each crank processes at most 25 contributor slots. `process_cancel_batch` and `finalize_cancel` are permissionless after cancellation starts, removing manager availability as a second refund-liveness dependency.
 
 ---
 

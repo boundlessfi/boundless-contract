@@ -134,15 +134,13 @@ boundless-contract/
 | `docs/ARCHITECTURE.md` | What lives on chain and why, roles, cross-contract calls |
 | `docs/DEPLOYMENT.md` | Fresh deploy on testnet or mainnet, token registration, admin rotation |
 | `docs/upgrade-runbook.md` | Upgrading live contracts, including mainnet 1.7.0 to 1.8.0 |
-| `docs/contract-ops-runbook.md` | Building, simulating, signing and submitting admin transactions |
-| `docs/multisig-guide.md` | Plain-English guide for signers; provisioning the multisig |
-| `docs/admin-custody-policy.md` | Custody policy: signers, thresholds, rotation, release validator |
-| `docs/threat-model.md` | Threat model for the 2.0.0 contracts and the 2.1.0 milestone split |
 | `docs/scout-audit-report.md` | Static analysis report |
 | `docs/storage-compatibility.md` | The storage compatibility suite |
 | `docs/dune-analytics.md` | Emitted events and Dune queries (`docs/dune-queries/`) |
-| `docs/push-payouts-feasibility.md` | Proposal: paying prizes at selection again |
 | `docs/audit/testnet-grant-run.md` | Latest testnet grant scenario run |
 | `docs/history/` | Finished procedures and the June 2026 audit, kept for the record |
+
+Signer custody, the multisig signing procedure and the threat model are kept
+privately and shared with auditors on request.
 
 Follow-ups live in `BACKLOG.md`. Contributing: `CONTRIBUTING.md`.

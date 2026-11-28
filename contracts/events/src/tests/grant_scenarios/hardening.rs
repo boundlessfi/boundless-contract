@@ -1,5 +1,5 @@
 //! Threat-model findings on the grant path. Each test states the behaviour
-//! the fix guarantees; the mapping to findings lives in docs/threat-model.md.
+//! the fix guarantees.
 
 use super::*;
 use crate::event_ops::MAX_REPUTATION_BUMP;

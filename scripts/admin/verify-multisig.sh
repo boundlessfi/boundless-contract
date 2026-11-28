@@ -3,7 +3,7 @@
 # verify-multisig.sh: pre-flight gate before transferring admin authority.
 #
 # Given a candidate multi-sig G-address, this script queries the network and
-# asserts the live signer configuration matches docs/admin-custody-policy.md:
+# asserts the live signer configuration matches the custody policy:
 #
 #   - exactly 3 signers + master key disabled
 #   - every signer is an ed25519 account key (no pre-auth tx or hash-x
@@ -127,7 +127,7 @@ echo "$ACCOUNT_JSON" | jq -r '.signers[] | select(.weight > 0) | "  " + .key + "
 echo
 if [[ $FAIL -gt 0 ]]; then
     echo -e "${RED}FAIL: $FAIL check(s) failed; $PASS passed.${NC}" >&2
-    echo "Do NOT rotate admin authority to this address. Re-provision per docs/admin-custody-policy.md." >&2
+    echo "Do NOT rotate admin authority to this address. Re-provision the multisig first." >&2
     exit 1
 fi
 
