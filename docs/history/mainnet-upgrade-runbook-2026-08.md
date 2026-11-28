@@ -119,7 +119,7 @@ envelope here.
 Admin for both contracts is `GCVK72I6TVJVDTTY4UKU6MQT4QJ2T2AAG3NULNEUDM46L3UOQYDSO4O2`:
 a 2-of-3 multisig (three weight-1 signers, master key weight 0 and therefore
 unable to authorize anything on its own). No key on the build machine can sign
-this. Follow `docs/contract-ops-runbook.md` Section 5 for the ceremony; sign
+this. Sign
 sequentially, then submit with `stellar tx send "<signed-xdr>" --network mainnet`.
 
 Decode every envelope before signing:

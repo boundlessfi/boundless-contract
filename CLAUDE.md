@@ -23,6 +23,7 @@ Source: <https://github.com/stellar/stellar-dev-skill>
 - **Tests cover the math.** Every payout split (single + multi-position + sweep) has a test that asserts both the recipient and the fee account deltas.
 - **Snapshots are inspection tooling, not history.** `test_snapshots/` is gitignored: snapshots are derived artifacts that `cargo test` regenerates from any commit, and committing them made PR diffs so large that the security scanners skipped them. When reviewing a storage-layout or auth change, regenerate locally and inspect the snapshot diff, but never commit snapshot files.
 - **Comment sparingly.** A comment earns its place only by stating a constraint the code cannot: an invariant, a security ordering, a compatibility trap, a non-obvious "why". Do not narrate what the code does, restate the function name, tag changes with version/PR numbers, or leave banners over self-evident blocks. When in doubt, delete it: dense explanatory comments read as AI-generated and make review harder, not easier. Match the density of the surrounding file.
+- **Keep operational security out of this repo.** It is public. Signer names and roles, key custody, signing channels and procedures, backend key handling, budgets and unpublished threat analysis belong in the team's private docs.
 
 ## Build, test, deploy
 
@@ -52,7 +53,7 @@ scripts/deploy/deploy.sh
 ./deploy_mainnet.sh           # see docs/DEPLOYMENT.md and docs/upgrade-runbook.md
 ```
 
-Mainnet admin operations live behind the multi-sig defined in `docs/admin-custody-policy.md`. Never touch mainnet without confirming the runbook prerequisites first.
+Mainnet admin operations live behind the 2-of-3 admin multisig. Never touch mainnet without confirming the runbook prerequisites first.
 
 ## Before opening a PR
 

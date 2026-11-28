@@ -7,9 +7,7 @@ mainnet every admin step is a 2-of-3 multisig transaction that
 records how mainnet went from events 1.7.0 and profile 1.2.0 to events 1.8.0
 and profile 1.2.1 on 17 October 2026.
 
-Related: `docs/contract-ops-runbook.md` (signing and submitting a multisig
-transaction), `docs/admin-custody-policy.md` (who signs what),
-`docs/DEPLOYMENT.md` (fresh deploys).
+Related: `docs/DEPLOYMENT.md` (fresh deploys).
 
 ## 1. How an upgrade works
 
@@ -112,8 +110,7 @@ stellar tx decode --output json-formatted < events-propose.xdr
 ```
 
 Signers sign sequentially (each signs the previous signer's output) and the
-final XDR is submitted from the CLI with `stellar tx send`
-(`docs/contract-ops-runbook.md`, Section 5).
+final XDR is submitted from the CLI with `stellar tx send`.
 
 ## 4. Mainnet procedure
 
@@ -410,7 +407,7 @@ After the unpause:
   crowdfunding releases until a validator is appointed. Appointing one is a
   separate decision: `propose_release_validator` from the multisig, then
   `accept_release_validator` signed by the validator key itself within
-  120,960 ledgers (`docs/admin-custody-policy.md`, Section 4.1).
+  120,960 ledgers.
 - Deploy the backend from the matching commit if it was not already live, and
   record every transaction hash in `deployments/mainnet-upgrades.jsonl`.
 

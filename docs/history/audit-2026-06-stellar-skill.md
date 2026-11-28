@@ -5,10 +5,9 @@
 > `stellar-dev-skill`; its findings were fixed or accepted that month. It
 > describes code that no longer exists: on-chain credits went in 1.1.0,
 > applicant and submission records in 2.0.0, and upgrades now go through
-> `propose_upgrade`, `apply_upgrade` and `migrate`. The current security
-> analysis is `docs/threat-model.md` and the current upgrade procedure is
-> `docs/upgrade-runbook.md`. File paths and function names below are as
-> audited.
+> `propose_upgrade`, `apply_upgrade` and `migrate`. The current upgrade
+> procedure is `docs/upgrade-runbook.md`. File paths and function names
+> below are as audited.
 
 Audit run against the freshly-installed Stellar Development Foundation
 `stellar-dev-skill` (https://github.com/stellar/stellar-dev-skill), specifically
@@ -245,7 +244,7 @@ Fix:
    `MigrationApplied(from, to)` storage marker so the migration can't
    double-run.
 
-Off-chain multisig (per `docs/admin-custody-policy.md`) covers the
+Off-chain multisig covers the
 exfiltration risk today. The timelock is what gives users a window to
 react to a bad upgrade.
 
