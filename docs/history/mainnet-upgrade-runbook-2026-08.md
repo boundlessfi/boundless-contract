@@ -9,7 +9,7 @@
 > file; its "Mainnet 1.7.0 to 2.0.0" section finishes that migration as part
 > of the 2.0.0 upgrade. Commands and paths below are as written then.
 
-Prepared 2026-08-18 from `feat/escrow-open-pool` @ `870e9a3`.
+Prepared 2026-08-18 from the events 1.7.0 and profile 1.2.0 code (wasm hashes in the table below).
 
 Every chain reading below was taken at preparation time. **Re-read them before
 signing.** What makes this upgrade safe is the state of mainnet, not the state
